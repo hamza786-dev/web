@@ -104,7 +104,7 @@ const ModalComponent = () => {
                         {/* Close Button */}
                         <button
                             onClick={closeModal}
-                            className="absolute top-4 right-4 text-3xl text-white hover:text-red-500 z-10"
+                            className="absolute top-4 right-4 text-3xl text-white` hover:text-red-500 z-10"
                         >
                             &times;
                         </button>
